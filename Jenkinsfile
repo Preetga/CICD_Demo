@@ -5,6 +5,8 @@ pipeline {
     environment {
         IMAGE_NAME = 'preethamlmd/cicd-demo'
         IMAGE_TAG = 'latest'
+
+        PATH+LOCAL_TOOLS = '/opt/homebrew/bin:/Users/preethamm/.docker/bin'
     }
 
     stages {
