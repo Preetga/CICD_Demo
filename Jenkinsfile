@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -6,7 +5,7 @@ pipeline {
         IMAGE_NAME = 'preethamlmd/cicd-demo'
         IMAGE_TAG = 'latest'
 
-        PATH+LOCAL_TOOLS = '/opt/homebrew/bin:/Users/preethamm/.docker/bin'
+        PATH+LOCAL_TOOLS = PATH = "/opt/homebrew/bin:/Users/preethamm/.docker/bin:${env.PATH}"
     }
 
     stages {
