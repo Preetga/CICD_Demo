@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+bin/
+
+# Maven build output
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# macOS files
+.DS_Store
