@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'preethamlmd/cicd-demo'
+        IMAGE_NAME = 'preethamlmd/cicd-demo_yash'
         IMAGE_TAG = 'latest'
         PATH = "/opt/homebrew/bin:/Users/preethamm/.docker/bin:${env.PATH}"
     }
